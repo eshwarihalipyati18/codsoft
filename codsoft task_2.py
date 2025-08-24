@@ -63,13 +63,13 @@ buttonzero.pack(side=LEFT)
 buttonequal = Button(frame4,text="=",width=10,height=4, command=lambda:calculate(),bg='light gray')
 buttonequal.pack(side=LEFT)
 
-buttonplus = Button(rightFrame,text="+",width=10,height=4, command=lambda:addtoText("/"))
+buttonplus = Button(rightFrame,text="/",width=10,height=4, command=lambda:addtoText("/"))
 buttonplus.pack()
-buttonsub = Button(rightFrame,text="-",width=10,height=4, command=lambda:addtoText("*"))
+buttonsub = Button(rightFrame,text="*",width=10,height=4, command=lambda:addtoText("*"))
 buttonsub.pack()
-buttonmul = Button(rightFrame,text="x",width=10,height=4, command=lambda:addtoText("-"))
+buttonmul = Button(rightFrame,text="-",width=10,height=4, command=lambda:addtoText("-"))
 buttonmul.pack()
-buttondiv = Button(rightFrame,text="/",width=10,height=4, command=lambda:addtoText("+"))
+buttondiv = Button(rightFrame,text="+",width=10,height=4, command=lambda:addtoText("+"))
 buttondiv.pack()
 
 
